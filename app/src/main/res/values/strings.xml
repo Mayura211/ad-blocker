@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdShield Mini</string>
+    <string name="tile_label">AdShield</string>
+    <string name="tile_sub_on">On</string>
+    <string name="tile_sub_off">Off</string>
+    <string name="tile_sub_setup">Setup needed</string>
+    <string name="tile_sub_hostname">Check hostname</string>
+    <string name="tile_sub_unsupported">Unsupported</string>
+    <string name="tile_sub_vpn">On · VPN may override</string>
+
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="detail_on">System Private DNS is set to your filtering hostname.</string>
+    <string name="detail_off">Your own Private DNS setting is untouched.</string>
+    <string name="detail_need_permission">One-time setup needed: grant permission below.</string>
+    <string name="btn_turn_on">Turn on</string>
+    <string name="btn_turn_off">Turn off (restore previous DNS)</string>
+
+    <string name="label_hostname">Filtering hostname: %1$s</string>
+    <string name="label_current_dns">System Private DNS now: %1$s</string>
+    <string name="label_permission">Permission (WRITE_SECURE_SETTINGS): %1$s</string>
+    <string name="perm_granted">granted</string>
+    <string name="perm_missing">not granted</string>
+    <string name="dns_off">Off</string>
+    <string name="dns_auto">Automatic</string>
+    <string name="dns_hostname">Hostname (%1$s)</string>
+    <string name="dns_unknown">Unrecognised mode (%1$s)</string>
+
+    <string name="onboarding_title">One-time setup</string>
+    <string name="onboarding_body">Android does not allow apps to change Private DNS on their own. Grant the permission once from a computer: enable Developer options and USB debugging on this phone, connect it, then run this command:</string>
+    <string name="btn_copy">Copy command</string>
+    <string name="btn_verify">Verify permission</string>
+    <string name="copied">Command copied</string>
+    <string name="verify_ok">Permission granted</string>
+    <string name="verify_missing">Permission still missing</string>
+    <string name="onboarding_fallback">Without the permission AdShield cannot switch anything. You can still set Private DNS by hand in Android Settings (Network and internet, Private DNS) using the hostname above.</string>
+
+    <string name="vpn_warning">A VPN is active. Private DNS may not apply to VPN traffic, so filtering can be bypassed.</string>
+    <string name="tile_help_title">Add the Quick Settings tile</string>
+    <string name="tile_help_body">Swipe down twice from the top of the screen, tap the pencil or Edit icon, then drag the AdShield tile into the active tiles.</string>
+    <string name="btn_settings">Settings</string>
+
+    <string name="settings_title">AdShield settings</string>
+    <string name="settings_hostname_label">Filtering DNS hostname (DNS-over-TLS)</string>
+    <string name="settings_hostname_help">Enter a hostname, not an IP address. Check that your provider supports DNS-over-TLS and review its privacy policy.</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_reset">Reset to default</string>
+    <string name="saved">Saved</string>
+
+    <string name="err_unsupported">This Android version does not support Private DNS (needs Android 9+).</string>
+    <string name="err_no_permission">Permission missing. Open AdShield Mini and complete the one-time setup.</string>
+    <string name="err_invalid_hostname">Invalid hostname. Use a name like dns.example.com.</string>
+    <string name="err_write_rejected">Android did not accept the change. Your previous DNS setting was restored.</string>
+</resources>
